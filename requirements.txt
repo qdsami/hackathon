@@ -1,0 +1,16 @@
+# Runtime dependencies (same as pyproject.toml). Recommended install: pip install -e ".[dev]"
+google-genai>=1.20
+pydantic>=2.6
+typer>=0.12
+rich>=13.7
+pymupdf>=1.24
+python-docx>=1.1
+python-dotenv>=1.0
+networkx>=3.2
+# web interface (optional): python -m reqmind ui
+streamlit>=1.40
+# tests
+pytest>=8.0
+# optional OCR for scanned PDF (also needs the Tesseract program, see README)
+# pytesseract>=0.3.10
+# pillow>=10.0
